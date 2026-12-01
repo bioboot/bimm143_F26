@@ -33,7 +33,7 @@ For the Fall 2026 quarter we will meet twice a week on Tuesday and Thursday at 9
 | 9 | 17 | [**Genome informatics and high throughput sequencing**](#17) <br> Searching genes and gene functions, Genome databases, Variation in the Genome, High-throughput sequencing technologies, biological applications, bioinformatics analysis methods; The Galaxy platform along with resources from the EBI & UCSC.  <br> **N.B.** This is an **online only session!**    | 
 | 9  | 18 | **Thanksgiving Holiday**   |
 | 10  | 19 | **Project:** [**Investigating pertussis resurgence mini-project**](#19) <br> A topical mini-project using web-scraping,JSON based APIs and advanced dplyr and ggplot to investigate brand new datasets associated with pertussis cases and longitudinal RNA-Seq on the immune response to vaccination.   |
-| 10 | 20 | [**Portfolio building and discussion of bioinformatics in industry**](#20) <br>Course summary and review, Making a public facing GitHub pages portfolio of your bioinformatics work; <br> Livestream interview with leading bioinformatics and genomics scientists from industry. **No in-person class** <br> **Project: Find a gene assignment due\!**        |
+| 10 | 20 | [**Portfolio building and discussion of bioinformatics in industry**](#20) <br>Course summary and review, Making a public facing GitHub pages portfolio of your bioinformatics work; <br> Livestream interview with leading bioinformatics and genomics scientists from industry. <br> **Project: Find a gene assignment due\!**        |
 
 
 # Class material
