@@ -684,13 +684,14 @@ Today’s lecture and hands-on sessions introduce Git, currently the most popula
 
 **Supporting material:**
 - Lecture Slides: [Large PDF]({{ site.baseurl }}/class-material/lecture20_BIMM143-large.pdf){:.no-push-state}{:target="_blank"},  
-- Ether-pad: [**Feedback**](https://etherpad.wikimedia.org/p/bimm143_w26){:.no-push-state}{:target="_blank"},  
-- ITS: [Triton-GPT anonymous feedback](https://forms.gle/Kb5ooKr32LSmkiAZA){:.no-push-state}{:target="_blank"}.  
- 
+- Ether-pad: [**Feedback**](https://board.net/p/bimm143_f26){:.no-push-state}{:target="_blank"},  
+- Lab: [Getting started with GitHub Copilot]({{ site.baseurl }}/class-material/github_copilot.html){:.no-push-state}{:target="_blank"}.
+
 
 
 - Resource for going further: [Happy Git with R](https://happygitwithr.com/){:.no-push-state}{:target="_blank"},  
-- DataCamp: [Bioinformatics Extension Track](https://bioboot.github.io/bimm143_W20/class-material/datacamp_extras.pdf){:.no-push-state}{:target="_blank"} 
+- DataCamp: [Bioinformatics Extension Track](https://bioboot.github.io/bimm143_W20/class-material/datacamp_extras.pdf){:.no-push-state}{:target="_blank"},
+- [**SET evaluations**](https://academicaffairs.ucsd.edu/Modules/Evals){:.no-push-state}{:target="_blank"}. 
 
 
 
